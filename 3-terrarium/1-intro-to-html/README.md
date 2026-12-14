@@ -162,7 +162,6 @@ Insert this `<head>` section between your opening and closing `<html>` tags:
 <head>
 	<title>Welcome to my Virtual Terrarium</title>
 	<meta charset="utf-8" />
-	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
 	<meta name="viewport" content="width=device-width, initial-scale=1" />
 </head>
 ```
@@ -170,9 +169,10 @@ Insert this `<head>` section between your opening and closing `<html>` tags:
 **Breaking down what each element accomplishes:**
 - **Sets** the page title that appears in browser tabs and search results
 - **Specifies** UTF-8 character encoding for proper text display worldwide
-- **Ensures** compatibility with modern versions of Internet Explorer
 - **Configures** responsive design by setting the viewport to match device width
 - **Controls** initial zoom level to display content at natural size
+
+For this HTML5 document, an `X-UA-Compatible` meta tag is unnecessary. Modern browsers use standards mode automatically, so leaving it out keeps the example short and current.
 
 > 🤔 **Think About This**: What would happen if you set a viewport meta tag like this: `<meta name="viewport" content="width=600">`? This would force the page to always be 600 pixels wide, breaking responsive design! Learn more about [proper viewport configuration](https://developer.mozilla.org/docs/Web/HTML/Viewport_meta_tag).
 
@@ -196,7 +196,6 @@ Update your HTML file to include the `<body>` element:
 	<head>
 		<title>Welcome to my Virtual Terrarium</title>
 		<meta charset="utf-8" />
-		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 	</head>
 	<body></body>
