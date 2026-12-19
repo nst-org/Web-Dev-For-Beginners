@@ -214,7 +214,7 @@ function updateGameObjects() {
 	// laser hit something
 	lasers.forEach((l) => {
 		enemies.forEach((m) => {
-			if (intersectRect(l.rectFromGameObject(), m.rectFromGameObject())) {
+			if (!l.dead && !m.dead && intersectRect(l.rectFromGameObject(), m.rectFromGameObject())) {
 				eventEmitter.emit(Messages.COLLISION_ENEMY_LASER, {
 					first: l,
 					second: m,
