@@ -127,12 +127,13 @@ The first two lines of any HTML file serve as the document's "introduction" to t
 
 ```html
 <!DOCTYPE html>
-<html></html>
+<html lang="en"></html>
 ```
 
 **Understanding what this code does:**
 - **Declares** the document type as HTML5 using `<!DOCTYPE html>`
 - **Creates** the root `<html>` element that will contain all page content
+- **Declares** the document language with `lang="en"` so screen readers pronounce content correctly and HTML validators do not warn
 - **Establishes** modern web standards for proper browser rendering
 - **Ensures** consistent display across different browsers and devices
 
@@ -192,7 +193,7 @@ Update your HTML file to include the `<body>` element:
 
 ```html
 <!DOCTYPE html>
-<html>
+<html lang="en">
 	<head>
 		<title>Welcome to my Virtual Terrarium</title>
 		<meta charset="utf-8" />
