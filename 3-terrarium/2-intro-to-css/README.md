@@ -171,6 +171,8 @@ flowchart TD
 > 3. **Classes** (.myClass) and attributes
 > 4. **Element selectors** (h1, div, p)
 > 5. **Browser defaults**
+> 
+> **Note:** These point values are a simplified teaching aid, not literal CSS points. CSS compares selector specificity using three categories: IDs, classes/attributes, and element selectors. A higher-priority category outweighs any number of selectors in a lower category. Inline styles are handled separately, while browser defaults belong to the CSS cascade rather than selector specificity.
 
 ## CSS Inheritance in Action
 
